@@ -1,0 +1,6 @@
+{
+  "name": "Bangladesh Railway",
+  "description": "Connecting People · Uniting Bangladesh — Scenic train journeys, online ticket booking, route explorer, and passenger services across Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
